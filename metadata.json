@@ -1,0 +1,8 @@
+{
+  "name": "Website Metadata & File OSINT Extractor",
+  "description": "Professional-grade Cyber Security OSINT scanner designed for metadata extraction, DNS auditing, SSL inspection, WHOIS tracking, and file EXIF/text leakage auditing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
